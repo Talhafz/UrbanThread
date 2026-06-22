@@ -1,48 +1,37 @@
-# Environment variables
-.env
-*.env
-!.env.example
 
-# Miscellaneous
+# Android build outputs
+*.apk
+*.aab
+*.dex
 *.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.buildlog/
-.history
-.svn/
-migrate_working_dir/
+*.so
+*.jar
+*.aar
 
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
+# Android specific
+android/app/build/
+android/app/debug/
+android/app/intermediates/
+android/app/generated/
+android/app/merged_assets/
+android/app/merged_native_libs/
+
+# Build directories
+build/
+.gradle/
 .idea/
+*.iml
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# Flutter/Dart specific
 .dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
 .pub-cache/
 .pub/
-/build/
+packages/
+pubspec.lock
 
-# Symbolication related
-app.*.symbols
+# macOS
+.DS_Store
 
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Android Studio
+android/local.properties
+android/*.iml
