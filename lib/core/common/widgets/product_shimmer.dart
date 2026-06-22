@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
 
 class ProductShimmer extends StatelessWidget {
   const ProductShimmer({super.key});

@@ -1,0 +1,1 @@
+/home/talha-fiaz/AndroidStudioProjects/TStore/android/app/build/intermediates/cxx/debug/713o4o21/obj/x86_64

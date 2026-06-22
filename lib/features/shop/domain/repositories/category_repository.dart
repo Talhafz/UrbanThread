@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/shop/domain/entities/category_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/category_entity.dart';
 
 abstract class CategoryRepository {
   Future<Either<String, List<CategoryEntity>>> getCategories();

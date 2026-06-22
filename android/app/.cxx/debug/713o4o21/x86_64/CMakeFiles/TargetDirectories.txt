@@ -1,0 +1,2 @@
+/home/talha-fiaz/AndroidStudioProjects/TStore/android/app/.cxx/debug/713o4o21/x86_64/CMakeFiles/edit_cache.dir
+/home/talha-fiaz/AndroidStudioProjects/TStore/android/app/.cxx/debug/713o4o21/x86_64/CMakeFiles/rebuild_cache.dir

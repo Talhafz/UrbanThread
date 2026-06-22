@@ -1,9 +1,9 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:t_store/core/common/view_models/rounded_image_view_model.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/common/view_models/rounded_image_view_model.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
 
 class RoundedImage extends StatelessWidget {
   const RoundedImage({

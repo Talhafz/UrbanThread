@@ -3,10 +3,10 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/features/personalization/presentation/views/settings_view.dart';
-import 'package:t_store/features/shop/presentation/views/home_view.dart';
-import 'package:t_store/features/shop/presentation/views/store_view.dart';
-import 'package:t_store/features/shop/presentation/views/wishlist_view.dart';
+import 'package:urban_thread/features/personalization/presentation/views/settings_view.dart';
+import 'package:urban_thread/features/shop/presentation/views/home_view.dart';
+import 'package:urban_thread/features/shop/presentation/views/store_view.dart';
+import 'package:urban_thread/features/shop/presentation/views/wishlist_view.dart';
 
 part 'navigation_menu_state.dart';
 

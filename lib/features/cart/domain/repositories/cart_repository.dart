@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/cart/domain/entities/cart_item_entity.dart';
+import 'package:urban_thread/features/cart/domain/entities/cart_item_entity.dart';
 
 abstract class CartRepository {
   Future<Either<String, List<CartItemEntity>>> getCartItems();

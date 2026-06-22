@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
-import 'package:t_store/features/reviews/domain/repositories/review_repository.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/repositories/review_repository.dart';
 
 class AddReviewUsecase implements UseCase<ReviewEntity, AddReviewParams> {
   final ReviewRepository repository;

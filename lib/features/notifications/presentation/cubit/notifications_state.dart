@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/features/notifications/domain/entities/notification_entity.dart';
+import 'package:urban_thread/features/notifications/domain/entities/notification_entity.dart';
 
 abstract class NotificationsState extends Equatable {
   const NotificationsState();

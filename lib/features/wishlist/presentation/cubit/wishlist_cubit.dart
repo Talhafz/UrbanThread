@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/wishlist/domain/entities/wishlist_item_entity.dart';
-import 'package:t_store/features/wishlist/domain/usecases/get_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/domain/usecases/add_to_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/domain/usecases/remove_from_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/presentation/cubit/wishlist_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/wishlist/domain/entities/wishlist_item_entity.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/get_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/add_to_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/remove_from_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/presentation/cubit/wishlist_state.dart';
 
 class WishlistCubit extends Cubit<WishlistState> {
   final GetWishlistUsecase getWishlistUsecase;

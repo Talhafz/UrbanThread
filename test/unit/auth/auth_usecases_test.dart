@@ -1,14 +1,14 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/auth/domain/entities/user_entity.dart';
-import 'package:t_store/features/auth/domain/repositories/auth_repository.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_in_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_up_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_out_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/reset_password_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/get_current_user_usecase.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/auth/domain/entities/user_entity.dart';
+import 'package:urban_thread/features/auth/domain/repositories/auth_repository.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_in_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_up_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_out_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/reset_password_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/get_current_user_usecase.dart';
 
 class MockAuthRepository extends Mock implements AuthRepository {}
 

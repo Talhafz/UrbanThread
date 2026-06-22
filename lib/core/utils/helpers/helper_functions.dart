@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:intl/intl.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/helpers/logger_helper.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/helpers/logger_helper.dart';
 
 class THelperFunctions {
   static Color? getColor(String value) {

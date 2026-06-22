@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/success_view_model.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/device/device_utility.dart';
+import 'package:urban_thread/core/common/view_models/success_view_model.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/device/device_utility.dart';
 
 class SuccessView extends StatelessWidget {
   const SuccessView({

@@ -3,10 +3,10 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/features/notifications/domain/entities/notification_entity.dart';
-import 'package:t_store/features/notifications/domain/repositories/notification_repository.dart';
-import 'package:t_store/features/notifications/presentation/cubit/notifications_cubit.dart';
-import 'package:t_store/features/notifications/presentation/cubit/notifications_state.dart';
+import 'package:urban_thread/features/notifications/domain/entities/notification_entity.dart';
+import 'package:urban_thread/features/notifications/domain/repositories/notification_repository.dart';
+import 'package:urban_thread/features/notifications/presentation/cubit/notifications_cubit.dart';
+import 'package:urban_thread/features/notifications/presentation/cubit/notifications_state.dart';
 
 // Mocks
 class MockNotificationRepository extends Mock

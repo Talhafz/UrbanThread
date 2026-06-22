@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/horizontal_small_list_view_item_view_model.dart';
-import 'package:t_store/core/common/widgets/horizontal_small_list_view.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/common/view_models/horizontal_small_list_view_item_view_model.dart';
+import 'package:urban_thread/core/common/widgets/horizontal_small_list_view.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
 
 class HomeCategories extends StatelessWidget {
   const HomeCategories({

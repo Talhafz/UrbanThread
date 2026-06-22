@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/dependency_injection/service_locator.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_cubit.dart';
-import 'package:t_store/features/auth/presentation/widgets/divider_widget.dart';
-import 'package:t_store/features/auth/presentation/widgets/login_form_section.dart';
-import 'package:t_store/features/auth/presentation/widgets/login_header_section.dart';
-import 'package:t_store/features/auth/presentation/widgets/sign_in_methods_section.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/dependency_injection/service_locator.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/divider_widget.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/login_form_section.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/login_header_section.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/sign_in_methods_section.dart';
 
 class LoginView extends StatelessWidget {
   const LoginView({super.key});

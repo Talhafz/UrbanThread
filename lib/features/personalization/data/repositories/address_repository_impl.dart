@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/personalization/data/models/address_model.dart';
-import 'package:t_store/features/personalization/domain/entities/address_entity.dart';
-import 'package:t_store/features/personalization/domain/repositories/address_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/personalization/data/models/address_model.dart';
+import 'package:urban_thread/features/personalization/domain/entities/address_entity.dart';
+import 'package:urban_thread/features/personalization/domain/repositories/address_repository.dart';
 
 class AddressRepositoryImpl implements AddressRepository {
   final SupabaseService supabaseService;

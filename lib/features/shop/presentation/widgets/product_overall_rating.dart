@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/features/shop/presentation/view_models/rating_progress_indicator_model.dart';
-import 'package:t_store/features/shop/presentation/widgets/rating_progress_indicator.dart';
+import 'package:urban_thread/features/shop/presentation/view_models/rating_progress_indicator_model.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/rating_progress_indicator.dart';
 
 class ProductOverallRating extends StatelessWidget {
   const ProductOverallRating({

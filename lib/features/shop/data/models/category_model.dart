@@ -1,4 +1,4 @@
-import 'package:t_store/features/shop/domain/entities/category_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/category_entity.dart';
 
 class CategoryModel extends CategoryEntity {
   const CategoryModel({

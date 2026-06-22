@@ -1,12 +1,11 @@
-# TStore - Flutter E-Commerce App
+# UrbanThread - Flutter E-Commerce App
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.38.4-blue.svg)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-3.10.3-blue.svg)](https://dart.dev)
+[![Flutter](https://img.shields.io/badge/Flutter-3.44.2-blue.svg)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-3.12.2-blue.svg)](https://dart.dev)
 [![Supabase](https://img.shields.io/badge/Supabase-Backend-green.svg)](https://supabase.com)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![wakatime](https://wakatime.com/badge/user/018c9017-daf8-45c1-be71-8b16fd238022/project/018e3724-1bcf-41fe-86c2-770c411d1f5f.svg)](https://wakatime.com/badge/user/018c9017-daf8-45c1-be71-8b16fd238022/project/018e3724-1bcf-41fe-86c2-770c411d1f5f)
 
-A full-featured e-commerce mobile application built with Flutter and Supabase, following Clean Architecture principles and SOLID design patterns. This project serves as a production-ready template for building scalable Flutter applications.
+UrbanThread is a full-featured e-commerce mobile application built with Flutter and Supabase, following Clean Architecture principles and SOLID design patterns. This project serves as a production-ready template for building scalable Flutter applications.
 
 ## Screenshots
 
@@ -119,8 +118,8 @@ lib/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/mahmoodhamdi/TStore.git
-   cd TStore
+   git clone https://github.com/talha-fiaz/UrbanThread.git
+   cd UrbanThread
    ```
 
 2. **Install dependencies**
@@ -389,10 +388,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Author
 
-**Mahmoud Hamdy**
-- LinkedIn: [@mahmoud-hamdy-alashwah](https://www.linkedin.com/in/mahmoud-hamdy-alashwah/)
-- GitHub: [@mahmoodhamdi](https://github.com/mahmoodhamdi)
-- Email: hmdy7486@gmail.com
+**Talha Fiaz**
+- LinkedIn: [@talha-fiaz](https://www.linkedin.com/in/talha-fiaz-675743361?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- Email: talhabsit@gmail.com
 
 ## Acknowledgments
 

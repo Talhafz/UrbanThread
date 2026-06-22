@@ -1,10 +1,10 @@
 import 'package:dartz/dartz.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/auth/data/models/user_model.dart';
-import 'package:t_store/features/auth/domain/entities/user_entity.dart';
-import 'package:t_store/features/auth/domain/repositories/auth_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/auth/data/models/user_model.dart';
+import 'package:urban_thread/features/auth/domain/entities/user_entity.dart';
+import 'package:urban_thread/features/auth/domain/repositories/auth_repository.dart';
 
 class AuthRepositoryImpl implements AuthRepository {
   final SupabaseService supabaseService;

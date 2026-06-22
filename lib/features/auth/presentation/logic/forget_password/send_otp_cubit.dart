@@ -1,10 +1,10 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/depandancy_injection/service_locator.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/features/auth/data/models/send_otp_req_body.dart';
-import 'package:t_store/features/auth/domain/usecases/send_otp_usecase.dart';
-import 'package:t_store/features/auth/presentation/logic/forget_password/send_otp_state.dart';
+import 'package:urban_thread/core/depandancy_injection/service_locator.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/features/auth/data/models/send_otp_req_body.dart';
+import 'package:urban_thread/features/auth/domain/usecases/send_otp_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/logic/forget_password/send_otp_state.dart';
 
 class SendOtpCubit extends Cubit<SendOtpState> {
   SendOtpCubit() : super(const SendOtpState());

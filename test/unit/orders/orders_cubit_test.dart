@@ -2,15 +2,15 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/orders/domain/entities/order_entity.dart';
-import 'package:t_store/features/orders/domain/repositories/order_repository.dart';
-import 'package:t_store/features/orders/domain/usecases/get_orders_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/get_order_by_id_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/create_order_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/cancel_order_usecase.dart';
-import 'package:t_store/features/orders/presentation/cubit/orders_cubit.dart';
-import 'package:t_store/features/orders/presentation/cubit/orders_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/orders/domain/entities/order_entity.dart';
+import 'package:urban_thread/features/orders/domain/repositories/order_repository.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_orders_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_order_by_id_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/create_order_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/cancel_order_usecase.dart';
+import 'package:urban_thread/features/orders/presentation/cubit/orders_cubit.dart';
+import 'package:urban_thread/features/orders/presentation/cubit/orders_state.dart';
 
 // Mocks
 class MockGetOrdersUsecase extends Mock implements GetOrdersUsecase {}

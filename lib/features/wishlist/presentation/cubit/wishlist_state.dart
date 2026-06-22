@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/features/wishlist/domain/entities/wishlist_item_entity.dart';
+import 'package:urban_thread/features/wishlist/domain/entities/wishlist_item_entity.dart';
 
 abstract class WishlistState extends Equatable {
   const WishlistState();

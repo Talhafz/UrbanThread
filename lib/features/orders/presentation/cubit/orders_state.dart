@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/features/orders/domain/entities/order_entity.dart';
+import 'package:urban_thread/features/orders/domain/entities/order_entity.dart';
 
 abstract class OrdersState extends Equatable {
   const OrdersState();

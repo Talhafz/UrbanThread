@@ -1,11 +1,11 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_in_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_up_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_out_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/reset_password_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/get_current_user_usecase.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_in_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_up_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_out_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/reset_password_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/get_current_user_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_state.dart';
 
 class AuthCubit extends Cubit<AuthState> {
   final SignInUsecase signInUsecase;

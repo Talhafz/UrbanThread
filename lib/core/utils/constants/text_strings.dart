@@ -4,7 +4,7 @@ class TTexts {
   static const String skip = "Skip";
   static const String done = "Done";
   static const String submit = "Submit";
-  static const String appName = "T-Store";
+  static const String appName = "UrbanThread";
   static const String tContinue = "Continue";
   static const String viewAll = "View All";
   static const String account = "Account";
@@ -64,7 +64,7 @@ class TTexts {
   static const String changeYourPasswordSubTitle =
       "Your Account Security is Our Priority! We've Sent You a Secure Link to Safely Change Your Password and Keep Your Account Protected.";
   static const String confirmEmailTitle = "Verify your email address!";
-  static const String confirmEmail = "hmdy7486@gmail.com";
+  static const String confirmEmail = "talhabsit@gmail.com";
   static const String confirmEmailSubTitle =
       "Congratulations! Your Account Awaits: Verify Your Email to Start Shopping and Experience a World of Unrivaled Deals and Personalized Offers.";
   static const String emailNotReceivedMessage =
@@ -79,7 +79,7 @@ class TTexts {
 
   // -- Home
   static const String homeAppbarTitle = "Good day for shopping";
-  static const String homeAppbarSubTitle = "Mahmoud Hamdy";
+  static const String homeAppbarSubTitle = "Talha Fiaz";
   static const String searchContainer = "Search in Store";
   static const String popularCategories = "Popular Categories";
 // -- Categories

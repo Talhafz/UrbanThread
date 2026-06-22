@@ -1,8 +1,8 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
-import 'package:t_store/core/utils/constants/api_constants.dart';
-import 'package:t_store/core/utils/exceptions/exceptions.dart';
-import 'package:t_store/features/shop/data/models/product_model.dart';
+import 'package:urban_thread/core/utils/constants/api_constants.dart';
+import 'package:urban_thread/core/utils/exceptions/exceptions.dart';
+import 'package:urban_thread/features/shop/data/models/product_model.dart';
 
 abstract class ShopRemoteDataSource {
   Future<Either<TExceptions, List<ProductModel>>> getProductsList(

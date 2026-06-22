@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/shop/data/models/category_model.dart';
-import 'package:t_store/features/shop/domain/entities/category_entity.dart';
-import 'package:t_store/features/shop/domain/repositories/category_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/shop/data/models/category_model.dart';
+import 'package:urban_thread/features/shop/domain/entities/category_entity.dart';
+import 'package:urban_thread/features/shop/domain/repositories/category_repository.dart';
 
 class CategoryRepositoryImpl implements CategoryRepository {
   final SupabaseService supabaseService;

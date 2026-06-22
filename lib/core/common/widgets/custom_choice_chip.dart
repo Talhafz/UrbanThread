@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/choice_chip_view_model.dart';
-import 'package:t_store/core/common/view_models/circular_container_view_model.dart';
-import 'package:t_store/core/common/widgets/circular_container.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/common/view_models/choice_chip_view_model.dart';
+import 'package:urban_thread/core/common/view_models/circular_container_view_model.dart';
+import 'package:urban_thread/core/common/widgets/circular_container.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
 
 class CustomChoiceChip extends StatelessWidget {
   //CustomChoiceChip >>

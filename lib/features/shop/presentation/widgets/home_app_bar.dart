@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/cart_counter_icon_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/cart_counter_icon.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/shop/presentation/views/cart_view.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/cart_counter_icon_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/cart_counter_icon.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/shop/presentation/views/cart_view.dart';
 
 class HomeAppBar extends StatelessWidget {
   const HomeAppBar({

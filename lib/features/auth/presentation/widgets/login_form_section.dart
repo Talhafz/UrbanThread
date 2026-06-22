@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/widgets/navigation_menu.dart';
-import 'package:t_store/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/core/dependency_injection/service_locator.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_cubit.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_state.dart';
-import 'package:t_store/features/auth/presentation/views/password_configuration/forget_password_view.dart';
-import 'package:t_store/features/auth/presentation/views/signup/sign_up_view.dart';
-import 'package:t_store/features/shop/presentation/controller/shop_cubit.dart';
+import 'package:urban_thread/core/common/widgets/navigation_menu.dart';
+import 'package:urban_thread/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/dependency_injection/service_locator.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_state.dart';
+import 'package:urban_thread/features/auth/presentation/views/password_configuration/forget_password_view.dart';
+import 'package:urban_thread/features/auth/presentation/views/signup/sign_up_view.dart';
+import 'package:urban_thread/features/shop/presentation/controller/shop_cubit.dart';
 
 class LoginFormSection extends StatefulWidget {
   const LoginFormSection({super.key});

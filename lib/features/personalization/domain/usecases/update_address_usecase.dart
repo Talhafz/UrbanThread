@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/personalization/domain/entities/address_entity.dart';
-import 'package:t_store/features/personalization/domain/repositories/address_repository.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/personalization/domain/entities/address_entity.dart';
+import 'package:urban_thread/features/personalization/domain/repositories/address_repository.dart';
 
 class UpdateAddressUsecase
     implements UseCase<AddressEntity, UpdateAddressParams> {

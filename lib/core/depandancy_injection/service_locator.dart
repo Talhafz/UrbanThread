@@ -1,19 +1,19 @@
 import 'package:get_it/get_it.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:t_store/core/network/dio_client.dart';
-import 'package:t_store/features/auth/data/data_sources/auth_local_data_source.dart';
-import 'package:t_store/features/auth/data/data_sources/auth_remote_data_source.dart';
-import 'package:t_store/features/auth/data/repository/auth_repo_impl.dart';
-import 'package:t_store/features/auth/domain/repository/auth_repo.dart';
-import 'package:t_store/features/auth/domain/usecases/get_cached_user_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/is_logged_in_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/login_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/logout_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/register_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/send_otp_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/set_new_password_usecase.dart';
-import 'package:t_store/features/auth/presentation/logic/login/login_cubit.dart';
-import 'package:t_store/features/auth/presentation/logic/register/register_cubit.dart';
+import 'package:urban_thread/core/network/dio_client.dart';
+import 'package:urban_thread/features/auth/data/data_sources/auth_local_data_source.dart';
+import 'package:urban_thread/features/auth/data/data_sources/auth_remote_data_source.dart';
+import 'package:urban_thread/features/auth/data/repository/auth_repo_impl.dart';
+import 'package:urban_thread/features/auth/domain/repository/auth_repo.dart';
+import 'package:urban_thread/features/auth/domain/usecases/get_cached_user_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/is_logged_in_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/login_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/logout_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/register_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/send_otp_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/set_new_password_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/logic/login/login_cubit.dart';
+import 'package:urban_thread/features/auth/presentation/logic/register/register_cubit.dart';
 
 final sl = GetIt.instance;
 

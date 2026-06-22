@@ -2,16 +2,16 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/cart/domain/entities/cart_item_entity.dart';
-import 'package:t_store/features/cart/domain/usecases/get_cart_items_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/add_to_cart_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/update_cart_item_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/remove_from_cart_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/clear_cart_usecase.dart';
-import 'package:t_store/features/cart/presentation/cubit/cart_cubit.dart';
-import 'package:t_store/features/cart/presentation/cubit/cart_state.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/cart/domain/entities/cart_item_entity.dart';
+import 'package:urban_thread/features/cart/domain/usecases/get_cart_items_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/add_to_cart_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/update_cart_item_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/remove_from_cart_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/clear_cart_usecase.dart';
+import 'package:urban_thread/features/cart/presentation/cubit/cart_cubit.dart';
+import 'package:urban_thread/features/cart/presentation/cubit/cart_state.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
 
 // Mocks
 class MockGetCartItemsUsecase extends Mock implements GetCartItemsUsecase {}

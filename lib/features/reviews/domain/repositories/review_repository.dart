@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
 
 abstract class ReviewRepository {
   Future<Either<String, List<ReviewEntity>>> getProductReviews(

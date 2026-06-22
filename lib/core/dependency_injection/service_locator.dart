@@ -1,101 +1,107 @@
 import 'package:get_it/get_it.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
 
 // Auth
-import 'package:t_store/features/auth/data/repositories/auth_repository_impl.dart';
-import 'package:t_store/features/auth/domain/repositories/auth_repository.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_in_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_up_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/sign_out_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/reset_password_usecase.dart';
-import 'package:t_store/features/auth/domain/usecases/get_current_user_usecase.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:urban_thread/features/auth/data/repositories/auth_repository_impl.dart';
+import 'package:urban_thread/features/auth/domain/repositories/auth_repository.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_in_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_up_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/sign_out_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/reset_password_usecase.dart';
+import 'package:urban_thread/features/auth/domain/usecases/get_current_user_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_cubit.dart';
 
 // Products
-import 'package:t_store/features/shop/data/repositories/product_repository_impl.dart';
-import 'package:t_store/features/shop/domain/repositories/product_repository.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_product_by_id_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/search_products_usecase.dart';
-import 'package:t_store/features/shop/presentation/cubit/products_cubit.dart';
+import 'package:urban_thread/features/shop/data/repositories/product_repository_impl.dart';
+import 'package:urban_thread/features/shop/domain/repositories/product_repository.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_product_by_id_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/search_products_usecase.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/products_cubit.dart';
+import 'package:urban_thread/features/shop/presentation/controller/shop_cubit.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_list_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_sorted_products_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_category_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_search_usecase.dart';
+import 'package:urban_thread/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
 
 // Categories
-import 'package:t_store/features/shop/data/repositories/category_repository_impl.dart';
-import 'package:t_store/features/shop/domain/repositories/category_repository.dart';
-import 'package:t_store/features/shop/domain/usecases/get_categories_usecase.dart';
-import 'package:t_store/features/shop/presentation/cubit/categories_cubit.dart';
+import 'package:urban_thread/features/shop/data/repositories/category_repository_impl.dart';
+import 'package:urban_thread/features/shop/domain/repositories/category_repository.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_categories_usecase.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/categories_cubit.dart';
 
 // Brands
-import 'package:t_store/features/shop/data/repositories/brand_repository_impl.dart';
-import 'package:t_store/features/shop/domain/repositories/brand_repository.dart';
-import 'package:t_store/features/shop/domain/usecases/get_brands_usecase.dart';
-import 'package:t_store/features/shop/presentation/cubit/brands_cubit.dart';
+import 'package:urban_thread/features/shop/data/repositories/brand_repository_impl.dart';
+import 'package:urban_thread/features/shop/domain/repositories/brand_repository.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_brands_usecase.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/brands_cubit.dart';
 
 // Banners
-import 'package:t_store/features/shop/data/repositories/banner_repository_impl.dart';
-import 'package:t_store/features/shop/domain/repositories/banner_repository.dart';
-import 'package:t_store/features/shop/domain/usecases/get_banners_usecase.dart';
-import 'package:t_store/features/shop/presentation/cubit/banners_cubit.dart';
+import 'package:urban_thread/features/shop/data/repositories/banner_repository_impl.dart';
+import 'package:urban_thread/features/shop/domain/repositories/banner_repository.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_banners_usecase.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/banners_cubit.dart';
 
 // Cart
-import 'package:t_store/features/cart/data/repositories/cart_repository_impl.dart';
-import 'package:t_store/features/cart/domain/repositories/cart_repository.dart';
-import 'package:t_store/features/cart/domain/usecases/get_cart_items_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/add_to_cart_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/update_cart_item_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/remove_from_cart_usecase.dart';
-import 'package:t_store/features/cart/domain/usecases/clear_cart_usecase.dart';
-import 'package:t_store/features/cart/presentation/cubit/cart_cubit.dart';
+import 'package:urban_thread/features/cart/data/repositories/cart_repository_impl.dart';
+import 'package:urban_thread/features/cart/domain/repositories/cart_repository.dart';
+import 'package:urban_thread/features/cart/domain/usecases/get_cart_items_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/add_to_cart_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/update_cart_item_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/remove_from_cart_usecase.dart';
+import 'package:urban_thread/features/cart/domain/usecases/clear_cart_usecase.dart';
+import 'package:urban_thread/features/cart/presentation/cubit/cart_cubit.dart';
 
 // Wishlist
-import 'package:t_store/features/wishlist/data/repositories/wishlist_repository_impl.dart';
-import 'package:t_store/features/wishlist/domain/repositories/wishlist_repository.dart';
-import 'package:t_store/features/wishlist/domain/usecases/get_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/domain/usecases/add_to_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/domain/usecases/remove_from_wishlist_usecase.dart';
-import 'package:t_store/features/wishlist/presentation/cubit/wishlist_cubit.dart';
+import 'package:urban_thread/features/wishlist/data/repositories/wishlist_repository_impl.dart';
+import 'package:urban_thread/features/wishlist/domain/repositories/wishlist_repository.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/get_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/add_to_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/domain/usecases/remove_from_wishlist_usecase.dart';
+import 'package:urban_thread/features/wishlist/presentation/cubit/wishlist_cubit.dart';
 
 // Orders
-import 'package:t_store/features/orders/data/repositories/order_repository_impl.dart';
-import 'package:t_store/features/orders/domain/repositories/order_repository.dart';
-import 'package:t_store/features/orders/domain/usecases/get_orders_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/get_order_by_id_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/create_order_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/cancel_order_usecase.dart';
-import 'package:t_store/features/orders/presentation/cubit/orders_cubit.dart';
+import 'package:urban_thread/features/orders/data/repositories/order_repository_impl.dart';
+import 'package:urban_thread/features/orders/domain/repositories/order_repository.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_orders_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_order_by_id_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/create_order_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/cancel_order_usecase.dart';
+import 'package:urban_thread/features/orders/presentation/cubit/orders_cubit.dart';
 
 // Addresses
-import 'package:t_store/features/personalization/data/repositories/address_repository_impl.dart';
-import 'package:t_store/features/personalization/domain/repositories/address_repository.dart';
-import 'package:t_store/features/personalization/domain/usecases/get_addresses_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/add_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/update_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/delete_address_usecase.dart';
-import 'package:t_store/features/personalization/presentation/cubit/addresses_cubit.dart';
+import 'package:urban_thread/features/personalization/data/repositories/address_repository_impl.dart';
+import 'package:urban_thread/features/personalization/domain/repositories/address_repository.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/get_addresses_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/add_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/update_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/delete_address_usecase.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/addresses_cubit.dart';
 
 // Reviews
-import 'package:t_store/features/reviews/data/repositories/review_repository_impl.dart';
-import 'package:t_store/features/reviews/domain/repositories/review_repository.dart';
-import 'package:t_store/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
-import 'package:t_store/features/reviews/domain/usecases/add_review_usecase.dart';
-import 'package:t_store/features/reviews/presentation/cubit/reviews_cubit.dart';
+import 'package:urban_thread/features/reviews/data/repositories/review_repository_impl.dart';
+import 'package:urban_thread/features/reviews/domain/repositories/review_repository.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/add_review_usecase.dart';
+import 'package:urban_thread/features/reviews/presentation/cubit/reviews_cubit.dart';
 
 // Profile
-import 'package:t_store/features/personalization/data/repositories/profile_repository_impl.dart';
-import 'package:t_store/features/personalization/domain/repositories/profile_repository.dart';
-import 'package:t_store/features/personalization/domain/usecases/get_profile_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/update_profile_usecase.dart';
-import 'package:t_store/features/personalization/presentation/cubit/profile_cubit.dart';
+import 'package:urban_thread/features/personalization/data/repositories/profile_repository_impl.dart';
+import 'package:urban_thread/features/personalization/domain/repositories/profile_repository.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/get_profile_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/update_profile_usecase.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/profile_cubit.dart';
 
 // Chat
-import 'package:t_store/features/chat/data/repositories/chat_repository_impl.dart';
-import 'package:t_store/features/chat/domain/repositories/chat_repository.dart';
-import 'package:t_store/features/chat/presentation/cubit/chat_cubit.dart';
+import 'package:urban_thread/features/chat/data/repositories/chat_repository_impl.dart';
+import 'package:urban_thread/features/chat/domain/repositories/chat_repository.dart';
+import 'package:urban_thread/features/chat/presentation/cubit/chat_cubit.dart';
 
 // Notifications
-import 'package:t_store/features/notifications/data/repositories/notification_repository_impl.dart';
-import 'package:t_store/features/notifications/domain/repositories/notification_repository.dart';
-import 'package:t_store/features/notifications/presentation/cubit/notifications_cubit.dart';
+import 'package:urban_thread/features/notifications/data/repositories/notification_repository_impl.dart';
+import 'package:urban_thread/features/notifications/domain/repositories/notification_repository.dart';
+import 'package:urban_thread/features/notifications/presentation/cubit/notifications_cubit.dart';
 
 final sl = GetIt.instance;
 
@@ -142,6 +148,16 @@ Future<void> setupServiceLocator() async {
         getProductByIdUsecase: sl(),
         searchProductsUsecase: sl(),
       ));
+
+  sl.registerFactory(() => ShopCubit(
+        getProductsListUsecase: sl(),
+        getSortedProductsUsecase: sl(),
+        getProductByIdUsecase: sl(),
+        getProductsByCategoryUsecase: sl(),
+        getProductsBySearchUsecase: sl(),
+      ));
+
+  sl.registerFactory(() => NavigationMenuCubit());
 
   // ==================== Categories ====================
   // Repository

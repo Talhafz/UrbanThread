@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/dependency_injection/service_locator.dart';
-import 'package:t_store/core/utils/service_locator/service_locator.dart'
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/dependency_injection/service_locator.dart';
+import 'package:urban_thread/core/utils/service_locator/service_locator.dart'
     as old_locator;
-import 'package:t_store/t_store.dart';
+import 'package:urban_thread/urban_thread.dart';
 
-void main() async {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   // Load environment variables
@@ -21,5 +21,5 @@ void main() async {
   // Setup old service locator (for backward compatibility with shop features)
   old_locator.setupOldServiceLocator();
 
-  runApp(const TStore());
+  runApp(const UrbanThread());
 }

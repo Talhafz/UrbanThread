@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
-import 'package:t_store/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
-import 'package:t_store/features/reviews/domain/usecases/add_review_usecase.dart';
-import 'package:t_store/features/reviews/presentation/cubit/reviews_state.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/add_review_usecase.dart';
+import 'package:urban_thread/features/reviews/presentation/cubit/reviews_state.dart';
 
 class ReviewsCubit extends Cubit<ReviewsState> {
   final GetProductReviewsUsecase getProductReviewsUsecase;

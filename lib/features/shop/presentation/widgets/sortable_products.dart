@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/common/widgets/product_shimmer.dart';
-import 'package:t_store/core/common/widgets/vertical_product_card.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/auth/presentation/widgets/grid_layout.dart';
-import 'package:t_store/features/shop/presentation/controller/shop_cubit.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/common/widgets/product_shimmer.dart';
+import 'package:urban_thread/core/common/widgets/vertical_product_card.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/grid_layout.dart';
+import 'package:urban_thread/features/shop/presentation/controller/shop_cubit.dart';
 
 class SortableProducts extends StatelessWidget {
   const SortableProducts({

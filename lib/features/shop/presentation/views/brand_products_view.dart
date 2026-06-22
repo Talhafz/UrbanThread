@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/brand_card_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/brand_card.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/shop/presentation/widgets/sortable_products.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/brand_card_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/brand_card.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/sortable_products.dart';
 
 class BrandProductsView extends StatelessWidget {
   const BrandProductsView({super.key});

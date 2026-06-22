@@ -1,5 +1,5 @@
-name: t_store
-description: "T Store"
+name: urban_thread
+description: "UrbanThread E-Commerce App"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
@@ -50,7 +50,7 @@ dependencies:
   flutter_dotenv: ^6.0.0
 
   # Location
-  geolocator: ^14.0.0
+  geolocator: ^13.0.1
   geocoding: ^4.0.0
   permission_handler: ^12.0.0+1
 
@@ -61,7 +61,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^6.0.0
+  flutter_lints: ^5.0.0
   mocktail: ^1.0.4
   bloc_test: ^10.0.0  
 

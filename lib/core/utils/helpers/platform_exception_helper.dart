@@ -1,5 +1,5 @@
 import 'package:flutter/services.dart';
-import 'package:t_store/core/utils/helpers/logger_helper.dart';
+import 'package:urban_thread/core/utils/helpers/logger_helper.dart';
 
 class PlatformExceptionHelper {
   static String handlePlatformError(PlatformException exception) {

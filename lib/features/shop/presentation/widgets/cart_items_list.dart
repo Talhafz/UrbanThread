@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/product_price_text_view_model.dart';
-import 'package:t_store/core/common/widgets/product_price_text.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/shop/presentation/widgets/cart_item.dart';
-import 'package:t_store/features/shop/presentation/widgets/product_quantity_with_add_and_remove_buttons.dart';
+import 'package:urban_thread/core/common/view_models/product_price_text_view_model.dart';
+import 'package:urban_thread/core/common/widgets/product_price_text.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/cart_item.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/product_quantity_with_add_and_remove_buttons.dart';
 
 class CartItemsList extends StatelessWidget {
   const CartItemsList({

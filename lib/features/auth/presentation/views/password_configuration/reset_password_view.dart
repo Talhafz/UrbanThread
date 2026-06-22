@@ -1,11 +1,11 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/device/device_utility.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/auth/presentation/views/login/login_view.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/device/device_utility.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/auth/presentation/views/login/login_view.dart';
 
 class ResetPasswordView extends StatelessWidget {
   const ResetPasswordView({super.key});

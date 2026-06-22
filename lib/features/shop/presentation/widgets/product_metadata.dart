@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/brand_title_with_verification_view_model.dart';
-import 'package:t_store/core/common/view_models/product_price_text_view_model.dart';
-import 'package:t_store/core/common/view_models/product_title_text_view_model.dart';
-import 'package:t_store/core/common/view_models/rounded_image_view_model.dart';
-import 'package:t_store/core/common/widgets/brand_title_with_verification.dart';
-import 'package:t_store/core/common/widgets/product_price_text.dart';
-import 'package:t_store/core/common/widgets/product_title_text.dart';
-import 'package:t_store/core/common/widgets/rounded_image.dart';
-import 'package:t_store/core/common/widgets/sale_tag.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/common/view_models/brand_title_with_verification_view_model.dart';
+import 'package:urban_thread/core/common/view_models/product_price_text_view_model.dart';
+import 'package:urban_thread/core/common/view_models/product_title_text_view_model.dart';
+import 'package:urban_thread/core/common/view_models/rounded_image_view_model.dart';
+import 'package:urban_thread/core/common/widgets/brand_title_with_verification.dart';
+import 'package:urban_thread/core/common/widgets/product_price_text.dart';
+import 'package:urban_thread/core/common/widgets/product_title_text.dart';
+import 'package:urban_thread/core/common/widgets/rounded_image.dart';
+import 'package:urban_thread/core/common/widgets/sale_tag.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
 
 class ProductMetadata extends StatelessWidget {
   const ProductMetadata({super.key});

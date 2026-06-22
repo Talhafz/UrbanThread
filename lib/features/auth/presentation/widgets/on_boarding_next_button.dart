@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/device/device_utility.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/auth/presentation/logic/on_boarding/on_boarding_cubit.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/device/device_utility.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/auth/presentation/logic/on_boarding/on_boarding_cubit.dart';
 
 class OnBoardingNextButton extends StatelessWidget {
   const OnBoardingNextButton({

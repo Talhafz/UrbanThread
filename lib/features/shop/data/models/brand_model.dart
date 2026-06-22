@@ -1,4 +1,4 @@
-import 'package:t_store/features/shop/domain/entities/brand_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/brand_entity.dart';
 
 class BrandModel extends BrandEntity {
   const BrandModel({

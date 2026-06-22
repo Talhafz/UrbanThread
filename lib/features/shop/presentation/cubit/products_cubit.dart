@@ -1,9 +1,9 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_product_by_id_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/search_products_usecase.dart';
-import 'package:t_store/features/shop/presentation/cubit/products_state.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_product_by_id_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/search_products_usecase.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/products_state.dart';
 
 class ProductsCubit extends Cubit<ProductsState> {
   final GetProductsUsecase getProductsUsecase;

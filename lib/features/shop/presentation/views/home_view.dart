@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/common/widgets/vertical_product_card.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/auth/presentation/widgets/grid_layout.dart';
-import 'package:t_store/features/shop/presentation/cubit/products_cubit.dart';
-import 'package:t_store/features/shop/presentation/cubit/products_state.dart';
-import 'package:t_store/features/shop/presentation/views/all_products_view.dart';
-import 'package:t_store/features/shop/presentation/widgets/home_header_section.dart';
-import 'package:t_store/features/shop/presentation/widgets/promo_banner_carousel_slider.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/common/widgets/vertical_product_card.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/grid_layout.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/products_cubit.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/products_state.dart';
+import 'package:urban_thread/features/shop/presentation/views/all_products_view.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/home_header_section.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/promo_banner_carousel_slider.dart';
 
 class HomeViewShimmer extends StatelessWidget {
   const HomeViewShimmer({super.key});

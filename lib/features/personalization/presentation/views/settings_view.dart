@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/widgets/primary_header_container.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/personalization/presentation/view_models/settings_menu_tile_model.dart';
-import 'package:t_store/features/personalization/presentation/views/user_addresses_view.dart';
-import 'package:t_store/features/personalization/presentation/widgets/account_settings_section.dart';
-import 'package:t_store/features/personalization/presentation/widgets/app_settings_section.dart';
-import 'package:t_store/features/personalization/presentation/widgets/settings_view_header_section.dart';
-import 'package:t_store/features/shop/presentation/views/orders_view.dart';
+import 'package:urban_thread/core/common/widgets/primary_header_container.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/personalization/presentation/view_models/settings_menu_tile_model.dart';
+import 'package:urban_thread/features/personalization/presentation/views/user_addresses_view.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/account_settings_section.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/app_settings_section.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/settings_view_header_section.dart';
+import 'package:urban_thread/features/shop/presentation/views/orders_view.dart';
 
 class SettingsView extends StatelessWidget {
   const SettingsView({super.key});

@@ -35,7 +35,7 @@ flutter test --coverage
 
 ## Architecture Overview
 
-TStore is a Flutter eCommerce app following **Clean Architecture** with three layers per feature:
+UrbanThread is a Flutter eCommerce app following **Clean Architecture** with three layers per feature:
 
 ```
 lib/

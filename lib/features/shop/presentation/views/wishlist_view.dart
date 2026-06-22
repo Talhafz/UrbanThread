@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/circular_icon_view_model.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/circular_icon.dart';
-import 'package:t_store/core/common/widgets/vertical_product_card.dart';
-import 'package:t_store/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/auth/presentation/widgets/grid_layout.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/circular_icon_view_model.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/circular_icon.dart';
+import 'package:urban_thread/core/common/widgets/vertical_product_card.dart';
+import 'package:urban_thread/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/grid_layout.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
 
 class WishlistView extends StatelessWidget {
   const WishlistView({super.key});

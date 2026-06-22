@@ -1,6 +1,6 @@
 // logout_cubit.dart
 import 'package:equatable/equatable.dart';
-import 'package:t_store/core/enums/status.dart';
+import 'package:urban_thread/core/enums/status.dart';
 
 class LogoutState extends Equatable {
   final LogoutStatus status;

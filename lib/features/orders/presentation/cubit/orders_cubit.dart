@@ -1,11 +1,11 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/orders/domain/repositories/order_repository.dart';
-import 'package:t_store/features/orders/domain/usecases/get_orders_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/get_order_by_id_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/create_order_usecase.dart';
-import 'package:t_store/features/orders/domain/usecases/cancel_order_usecase.dart';
-import 'package:t_store/features/orders/presentation/cubit/orders_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/orders/domain/repositories/order_repository.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_orders_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/get_order_by_id_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/create_order_usecase.dart';
+import 'package:urban_thread/features/orders/domain/usecases/cancel_order_usecase.dart';
+import 'package:urban_thread/features/orders/presentation/cubit/orders_state.dart';
 
 class OrdersCubit extends Cubit<OrdersState> {
   final GetOrdersUsecase getOrdersUsecase;

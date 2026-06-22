@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
 
 class SelectedProductImage extends StatelessWidget {
   const SelectedProductImage({

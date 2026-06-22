@@ -1,12 +1,12 @@
 import 'package:equatable/equatable.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/utils/exceptions/exceptions.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
-import 'package:t_store/features/shop/domain/usecases/get_product_by_id_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_by_category_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_by_search_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_list_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_sorted_products_usecase.dart';
+import 'package:urban_thread/core/utils/exceptions/exceptions.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_product_by_id_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_category_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_search_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_list_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_sorted_products_usecase.dart';
 
 part 'shop_state.dart';
 

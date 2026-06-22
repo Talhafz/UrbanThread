@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/features/auth/presentation/view_models/on_boarding_model.dart';
-import 'package:t_store/features/auth/presentation/logic/on_boarding/on_boarding_cubit.dart';
-import 'package:t_store/features/auth/presentation/widgets/on_boarding_dot_navigation.dart';
-import 'package:t_store/features/auth/presentation/widgets/on_boarding_next_button.dart';
-import 'package:t_store/features/auth/presentation/widgets/on_boarding_page.dart';
-import 'package:t_store/features/auth/presentation/widgets/on_boarding_skip_button.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/features/auth/presentation/view_models/on_boarding_model.dart';
+import 'package:urban_thread/features/auth/presentation/logic/on_boarding/on_boarding_cubit.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/on_boarding_dot_navigation.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/on_boarding_next_button.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/on_boarding_page.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/on_boarding_skip_button.dart';
 
 class OnBoardingView extends StatelessWidget {
   const OnBoardingView({super.key});

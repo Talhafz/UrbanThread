@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:t_store/core/common/widgets/banner_carousel_slider.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/shop/presentation/cubit/banners_cubit.dart';
-import 'package:t_store/features/shop/presentation/cubit/banners_state.dart';
+import 'package:urban_thread/core/common/widgets/banner_carousel_slider.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/banners_cubit.dart';
+import 'package:urban_thread/features/shop/presentation/cubit/banners_state.dart';
 
 class PromoBannerCarouselSlider extends StatefulWidget {
   const PromoBannerCarouselSlider({

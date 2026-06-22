@@ -1,11 +1,11 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
-import 'package:t_store/features/shop/domain/repositories/product_repository.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_product_by_id_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/search_products_usecase.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/repositories/product_repository.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_product_by_id_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/search_products_usecase.dart';
 
 class MockProductRepository extends Mock implements ProductRepository {}
 

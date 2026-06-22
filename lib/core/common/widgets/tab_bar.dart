@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/tab_bar_view_model.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/device/device_utility.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/common/view_models/tab_bar_view_model.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/device/device_utility.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
 
 class CustomTabBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomTabBar({super.key, required this.tabBarModel});

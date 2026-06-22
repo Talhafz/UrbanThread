@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
 
 class GridLayout extends StatelessWidget {
   const GridLayout({

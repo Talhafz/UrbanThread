@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/brand_card_view_model.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/brand_card.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/auth/presentation/widgets/grid_layout.dart';
-import 'package:t_store/features/shop/presentation/views/brand_products_view.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/brand_card_view_model.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/brand_card.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/grid_layout.dart';
+import 'package:urban_thread/features/shop/presentation/views/brand_products_view.dart';
 
 class AllBrandsView extends StatelessWidget {
   const AllBrandsView({super.key});

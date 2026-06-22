@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/get_addresses_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/add_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/update_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/delete_address_usecase.dart';
-import 'package:t_store/features/personalization/presentation/cubit/addresses_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/get_addresses_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/add_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/update_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/delete_address_usecase.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/addresses_state.dart';
 
 class AddressesCubit extends Cubit<AddressesState> {
   final GetAddressesUsecase getAddressesUsecase;

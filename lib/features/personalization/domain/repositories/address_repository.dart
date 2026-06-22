@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/personalization/domain/entities/address_entity.dart';
+import 'package:urban_thread/features/personalization/domain/entities/address_entity.dart';
 
 abstract class AddressRepository {
   Future<Either<String, List<AddressEntity>>> getAddresses();

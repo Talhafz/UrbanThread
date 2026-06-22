@@ -1,4 +1,4 @@
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
 
 class ReviewModel extends ReviewEntity {
   const ReviewModel({

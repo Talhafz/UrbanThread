@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:readmore/readmore.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
 
 class ReadMore extends StatelessWidget {
   const ReadMore({

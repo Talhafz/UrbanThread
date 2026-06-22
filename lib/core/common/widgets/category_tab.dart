@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/category_tab_view_model.dart';
-import 'package:t_store/core/common/view_models/grid_layout_view_model.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/brand_showcase.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/common/widgets/vertical_product_card.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/auth/presentation/widgets/grid_layout.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/core/common/view_models/category_tab_view_model.dart';
+import 'package:urban_thread/core/common/view_models/grid_layout_view_model.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/brand_showcase.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/common/widgets/vertical_product_card.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/grid_layout.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
 
 class CategoryTab extends StatelessWidget {
   const CategoryTab({

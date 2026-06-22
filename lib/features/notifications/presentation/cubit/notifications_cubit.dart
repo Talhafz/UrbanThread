@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/features/notifications/domain/entities/notification_entity.dart';
-import 'package:t_store/features/notifications/domain/repositories/notification_repository.dart';
-import 'package:t_store/features/notifications/presentation/cubit/notifications_state.dart';
+import 'package:urban_thread/features/notifications/domain/entities/notification_entity.dart';
+import 'package:urban_thread/features/notifications/domain/repositories/notification_repository.dart';
+import 'package:urban_thread/features/notifications/presentation/cubit/notifications_state.dart';
 
 class NotificationsCubit extends Cubit<NotificationsState> {
   final NotificationRepository repository;

@@ -1,10 +1,10 @@
 // get_cached_user_cubit.dart
 
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/depandancy_injection/service_locator.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/features/auth/domain/usecases/get_cached_user_usecase.dart';
-import 'package:t_store/features/auth/presentation/logic/get_cached_user/get_cached_user_state.dart';
+import 'package:urban_thread/core/depandancy_injection/service_locator.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/features/auth/domain/usecases/get_cached_user_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/logic/get_cached_user/get_cached_user_state.dart';
 
 class CachedUserCubit extends Cubit<CachedUserState> {
   CachedUserCubit() : super(const CachedUserState());

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/read_more.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/shop/presentation/views/product_reviews_view.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/read_more.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/shop/presentation/views/product_reviews_view.dart';
 
 class ProductDescriptionAndReviewsSection extends StatelessWidget {
   const ProductDescriptionAndReviewsSection({

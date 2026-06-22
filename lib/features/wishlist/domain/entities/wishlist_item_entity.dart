@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
 
 class WishlistItemEntity extends Equatable {
   final String id;

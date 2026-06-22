@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/cart/data/models/cart_item_model.dart';
-import 'package:t_store/features/cart/domain/entities/cart_item_entity.dart';
-import 'package:t_store/features/cart/domain/repositories/cart_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/cart/data/models/cart_item_model.dart';
+import 'package:urban_thread/features/cart/domain/entities/cart_item_entity.dart';
+import 'package:urban_thread/features/cart/domain/repositories/cart_repository.dart';
 
 class CartRepositoryImpl implements CartRepository {
   final SupabaseService supabaseService;

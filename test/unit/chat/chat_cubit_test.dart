@@ -3,10 +3,10 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/features/chat/domain/entities/chat_message_entity.dart';
-import 'package:t_store/features/chat/domain/repositories/chat_repository.dart';
-import 'package:t_store/features/chat/presentation/cubit/chat_cubit.dart';
-import 'package:t_store/features/chat/presentation/cubit/chat_state.dart';
+import 'package:urban_thread/features/chat/domain/entities/chat_message_entity.dart';
+import 'package:urban_thread/features/chat/domain/repositories/chat_repository.dart';
+import 'package:urban_thread/features/chat/presentation/cubit/chat_cubit.dart';
+import 'package:urban_thread/features/chat/presentation/cubit/chat_state.dart';
 
 // Mocks
 class MockChatRepository extends Mock implements ChatRepository {}

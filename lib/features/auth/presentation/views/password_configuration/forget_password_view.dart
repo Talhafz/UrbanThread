@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/auth/presentation/widgets/forget_password_form_section.dart';
-import 'package:t_store/features/auth/presentation/widgets/forget_password_header_section.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/forget_password_form_section.dart';
+import 'package:urban_thread/features/auth/presentation/widgets/forget_password_header_section.dart';
 
 class ForgetPasswordView extends StatelessWidget {
   const ForgetPasswordView({super.key});

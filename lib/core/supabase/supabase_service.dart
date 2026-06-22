@@ -1,5 +1,5 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
-import 'package:t_store/core/supabase/supabase_config.dart';
+import 'package:urban_thread/core/supabase/supabase_config.dart';
 
 /// Supabase Service - Singleton class for Supabase operations
 class SupabaseService {

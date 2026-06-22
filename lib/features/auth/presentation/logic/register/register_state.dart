@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/core/enums/status.dart';
+import 'package:urban_thread/core/enums/status.dart';
 
 class RegisterState extends Equatable {
   final RegisterStatus status;

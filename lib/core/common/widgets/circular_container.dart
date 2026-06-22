@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/circular_container_view_model.dart';
+import 'package:urban_thread/core/common/view_models/circular_container_view_model.dart';
 
 class CircularContainer extends StatelessWidget {
   const CircularContainer({

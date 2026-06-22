@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/shop/data/models/product_model.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
-import 'package:t_store/features/shop/domain/repositories/product_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/shop/data/models/product_model.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/repositories/product_repository.dart';
 
 class ProductRepositoryImpl implements ProductRepository {
   final SupabaseService supabaseService;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/horizontal_small_list_view_item_view_model.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/shop/presentation/views/sub_category_view.dart';
+import 'package:urban_thread/core/common/view_models/horizontal_small_list_view_item_view_model.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/shop/presentation/views/sub_category_view.dart';
 
 class HorizontalSmallListViewItem extends StatelessWidget {
   const HorizontalSmallListViewItem({

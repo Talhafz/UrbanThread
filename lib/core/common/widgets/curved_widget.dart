@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/widgets/curverd_edges/curverd_edges.dart';
+import 'package:urban_thread/core/common/widgets/curverd_edges/curverd_edges.dart';
 
 class CurvedWidget extends StatelessWidget {
   const CurvedWidget({

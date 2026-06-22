@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/orders/data/models/order_model.dart';
-import 'package:t_store/features/orders/domain/entities/order_entity.dart';
-import 'package:t_store/features/orders/domain/repositories/order_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/orders/data/models/order_model.dart';
+import 'package:urban_thread/features/orders/domain/entities/order_entity.dart';
+import 'package:urban_thread/features/orders/domain/repositories/order_repository.dart';
 
 class OrderRepositoryImpl implements OrderRepository {
   final SupabaseService supabaseService;

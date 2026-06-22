@@ -1,8 +1,8 @@
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/features/auth/domain/entities/user_entity.dart';
-import 'package:t_store/features/auth/domain/repositories/auth_repository.dart';
+import 'package:urban_thread/features/auth/domain/entities/user_entity.dart';
+import 'package:urban_thread/features/auth/domain/repositories/auth_repository.dart';
 
 // Create a mock implementation of AuthRepository for testing
 class MockAuthRepository extends Mock implements AuthRepository {}

@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/circular_container_view_model.dart';
-import 'package:t_store/core/common/view_models/success_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/circular_container.dart';
-import 'package:t_store/core/common/widgets/navigation_menu.dart';
-import 'package:t_store/core/common/widgets/success_view.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/features/shop/presentation/widgets/billing_address_section.dart';
-import 'package:t_store/features/shop/presentation/widgets/billing_amount_sction.dart';
-import 'package:t_store/features/shop/presentation/widgets/billing_payment_section.dart';
-import 'package:t_store/features/shop/presentation/widgets/cart_items_list.dart';
-import 'package:t_store/features/shop/presentation/widgets/coupon_code.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/circular_container_view_model.dart';
+import 'package:urban_thread/core/common/view_models/success_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/circular_container.dart';
+import 'package:urban_thread/core/common/widgets/navigation_menu.dart';
+import 'package:urban_thread/core/common/widgets/success_view.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/billing_address_section.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/billing_amount_sction.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/billing_payment_section.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/cart_items_list.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/coupon_code.dart';
 
 class CheckoutView extends StatelessWidget {
   const CheckoutView({super.key});

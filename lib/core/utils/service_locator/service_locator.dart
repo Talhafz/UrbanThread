@@ -1,12 +1,12 @@
 import 'package:dio/dio.dart';
 import 'package:get_it/get_it.dart';
-import 'package:t_store/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
-import 'package:t_store/features/shop/data/data_sources/shop_remote_data_source.dart';
-import 'package:t_store/features/shop/data/repository_impl/shop_repository_impl.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_by_category_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_by_search_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_products_list_usecase.dart';
-import 'package:t_store/features/shop/domain/usecases/get_sorted_products_usecase.dart';
+import 'package:urban_thread/core/cubits/navigation_menu_cubit/navigation_menu_cubit.dart';
+import 'package:urban_thread/features/shop/data/data_sources/shop_remote_data_source.dart';
+import 'package:urban_thread/features/shop/data/repository_impl/shop_repository_impl.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_category_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_by_search_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_products_list_usecase.dart';
+import 'package:urban_thread/features/shop/domain/usecases/get_sorted_products_usecase.dart';
 
 final getIt = GetIt.instance;
 
@@ -39,5 +39,7 @@ void setupOldServiceLocator() {
 
 // register controllers
   // NavigationMenuCubit
-  getIt.registerFactory<NavigationMenuCubit>(() => NavigationMenuCubit());
+  if (!getIt.isRegistered<NavigationMenuCubit>()) {
+    getIt.registerFactory<NavigationMenuCubit>(() => NavigationMenuCubit());
+  }
 }

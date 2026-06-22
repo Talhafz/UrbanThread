@@ -2,11 +2,11 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
-import 'package:t_store/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
-import 'package:t_store/features/reviews/domain/usecases/add_review_usecase.dart';
-import 'package:t_store/features/reviews/presentation/cubit/reviews_cubit.dart';
-import 'package:t_store/features/reviews/presentation/cubit/reviews_state.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/get_product_reviews_usecase.dart';
+import 'package:urban_thread/features/reviews/domain/usecases/add_review_usecase.dart';
+import 'package:urban_thread/features/reviews/presentation/cubit/reviews_cubit.dart';
+import 'package:urban_thread/features/reviews/presentation/cubit/reviews_state.dart';
 
 // Mocks
 class MockGetProductReviewsUsecase extends Mock

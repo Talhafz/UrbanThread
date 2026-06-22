@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/chat/data/models/chat_message_model.dart';
-import 'package:t_store/features/chat/domain/entities/chat_message_entity.dart';
-import 'package:t_store/features/chat/domain/repositories/chat_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/chat/data/models/chat_message_model.dart';
+import 'package:urban_thread/features/chat/domain/entities/chat_message_entity.dart';
+import 'package:urban_thread/features/chat/domain/repositories/chat_repository.dart';
 
 class ChatRepositoryImpl implements ChatRepository {
   final SupabaseService supabaseService;

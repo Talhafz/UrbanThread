@@ -1,4 +1,4 @@
-import 'package:t_store/features/shop/domain/entities/banner_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/banner_entity.dart';
 
 class BannerModel extends BannerEntity {
   const BannerModel({

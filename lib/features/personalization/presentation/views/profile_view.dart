@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/personalization/presentation/view_models/profile_entity_tile_model.dart';
-import 'package:t_store/features/personalization/presentation/widgets/personal_information_section.dart';
-import 'package:t_store/features/personalization/presentation/widgets/profile_information_section.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/personalization/presentation/view_models/profile_entity_tile_model.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/personal_information_section.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/profile_information_section.dart';
 
 class ProfileView extends StatelessWidget {
   const ProfileView({super.key});

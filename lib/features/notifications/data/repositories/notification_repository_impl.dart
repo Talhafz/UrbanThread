@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/notifications/data/models/notification_model.dart';
-import 'package:t_store/features/notifications/domain/entities/notification_entity.dart';
-import 'package:t_store/features/notifications/domain/repositories/notification_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/notifications/data/models/notification_model.dart';
+import 'package:urban_thread/features/notifications/domain/entities/notification_entity.dart';
+import 'package:urban_thread/features/notifications/domain/repositories/notification_repository.dart';
 
 class NotificationRepositoryImpl implements NotificationRepository {
   final SupabaseService supabaseService;

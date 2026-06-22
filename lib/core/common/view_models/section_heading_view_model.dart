@@ -1,6 +1,6 @@
 //Section Heading Model >>
 import 'package:flutter/material.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
 
 class SectionHeadingModel {
   final Color? textColor;

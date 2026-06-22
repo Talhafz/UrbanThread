@@ -1,4 +1,4 @@
-import 'package:t_store/features/personalization/domain/entities/address_entity.dart';
+import 'package:urban_thread/features/personalization/domain/entities/address_entity.dart';
 
 class AddressModel extends AddressEntity {
   const AddressModel({

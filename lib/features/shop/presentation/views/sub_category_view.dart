@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/app_bar_view_model.dart';
-import 'package:t_store/core/common/view_models/rounded_image_view_model.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/app_bar.dart';
-import 'package:t_store/core/common/widgets/horizontal_product_card.dart';
-import 'package:t_store/core/common/widgets/rounded_image.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/utils/constants/image_strings.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/common/view_models/app_bar_view_model.dart';
+import 'package:urban_thread/core/common/view_models/rounded_image_view_model.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/app_bar.dart';
+import 'package:urban_thread/core/common/widgets/horizontal_product_card.dart';
+import 'package:urban_thread/core/common/widgets/rounded_image.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/utils/constants/image_strings.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
 
 class SubCategoryView extends StatelessWidget {
   const SubCategoryView({super.key});

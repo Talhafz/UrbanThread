@@ -1,8 +1,8 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/utils/exceptions/exceptions.dart';
-import 'package:t_store/features/shop/data/data_sources/shop_remote_data_source.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
-import 'package:t_store/features/shop/domain/repository/shop_repository.dart';
+import 'package:urban_thread/core/utils/exceptions/exceptions.dart';
+import 'package:urban_thread/features/shop/data/data_sources/shop_remote_data_source.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/features/shop/domain/repository/shop_repository.dart';
 
 class ShopRepositoryImpl implements ShopRepository {
   final ShopRemoteDataSource remoteDataSource;

@@ -1,4 +1,4 @@
-import 'package:t_store/core/common/view_models/brand_showcase_view_model.dart';
+import 'package:urban_thread/core/common/view_models/brand_showcase_view_model.dart';
 
 class CategoryTabModel {
  final BrandShowcaseModel brandShowcaseModel;

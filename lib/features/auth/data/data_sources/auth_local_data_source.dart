@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:t_store/core/utils/helpers/logger_helper.dart';
-import 'package:t_store/core/utils/helpers/shared_preferences_exception_helper.dart';
-import 'package:t_store/features/auth/data/models/login_response.dart';
+import 'package:urban_thread/core/utils/helpers/logger_helper.dart';
+import 'package:urban_thread/core/utils/helpers/shared_preferences_exception_helper.dart';
+import 'package:urban_thread/features/auth/data/models/login_response.dart';
 
 abstract class AuthLocalDataSource {
   Future<void> cacheUserData(LoginUserData userData);

@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/depandancy_injection/service_locator.dart';
-import 'package:t_store/core/usecase/usecase.dart';
-import 'package:t_store/features/auth/data/models/send_otp_req_body.dart';
-import 'package:t_store/features/auth/data/models/send_otp_response.dart';
-import 'package:t_store/features/auth/domain/repository/auth_repo.dart';
+import 'package:urban_thread/core/depandancy_injection/service_locator.dart';
+import 'package:urban_thread/core/usecase/usecase.dart';
+import 'package:urban_thread/features/auth/data/models/send_otp_req_body.dart';
+import 'package:urban_thread/features/auth/data/models/send_otp_response.dart';
+import 'package:urban_thread/features/auth/domain/repository/auth_repo.dart';
 
 class SendOtpUsecase extends UseCase<Either, SendOtpParms> {
   @override

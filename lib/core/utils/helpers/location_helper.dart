@@ -5,10 +5,10 @@ import 'package:flutter/services.dart';
 import 'package:geocoding/geocoding.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:permission_handler/permission_handler.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/core/utils/constants/colors.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/core/utils/helpers/logger_helper.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/core/utils/constants/colors.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/utils/helpers/logger_helper.dart';
 
 class LocationHelper {
   static LocationSettings getPlatformSpecificSettings() {

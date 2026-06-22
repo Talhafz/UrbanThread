@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/shop/presentation/widgets/order_list_item.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/shop/presentation/widgets/order_list_item.dart';
 
 class OrdersList extends StatelessWidget {
   const OrdersList({super.key});

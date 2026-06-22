@@ -2,19 +2,19 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:dartz/dartz.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/auth/domain/entities/user_entity.dart';
-import 'package:t_store/features/personalization/domain/entities/address_entity.dart';
-import 'package:t_store/features/personalization/domain/usecases/get_profile_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/update_profile_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/get_addresses_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/add_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/update_address_usecase.dart';
-import 'package:t_store/features/personalization/domain/usecases/delete_address_usecase.dart';
-import 'package:t_store/features/personalization/presentation/cubit/profile_cubit.dart';
-import 'package:t_store/features/personalization/presentation/cubit/profile_state.dart';
-import 'package:t_store/features/personalization/presentation/cubit/addresses_cubit.dart';
-import 'package:t_store/features/personalization/presentation/cubit/addresses_state.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/auth/domain/entities/user_entity.dart';
+import 'package:urban_thread/features/personalization/domain/entities/address_entity.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/get_profile_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/update_profile_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/get_addresses_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/add_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/update_address_usecase.dart';
+import 'package:urban_thread/features/personalization/domain/usecases/delete_address_usecase.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/profile_cubit.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/profile_state.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/addresses_cubit.dart';
+import 'package:urban_thread/features/personalization/presentation/cubit/addresses_state.dart';
 
 // Mocks
 class MockGetProfileUsecase extends Mock implements GetProfileUsecase {}

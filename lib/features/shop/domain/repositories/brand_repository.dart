@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/shop/domain/entities/brand_entity.dart';
+import 'package:urban_thread/features/shop/domain/entities/brand_entity.dart';
 
 abstract class BrandRepository {
   Future<Either<String, List<BrandEntity>>> getBrands();

@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/usecases/usecase.dart';
-import 'package:t_store/features/orders/domain/entities/order_entity.dart';
-import 'package:t_store/features/orders/domain/repositories/order_repository.dart';
+import 'package:urban_thread/core/usecases/usecase.dart';
+import 'package:urban_thread/features/orders/domain/entities/order_entity.dart';
+import 'package:urban_thread/features/orders/domain/repositories/order_repository.dart';
 
 class CreateOrderUsecase implements UseCase<OrderEntity, CreateOrderParams> {
   final OrderRepository repository;

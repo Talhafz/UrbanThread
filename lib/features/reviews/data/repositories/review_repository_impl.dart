@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/reviews/data/models/review_model.dart';
-import 'package:t_store/features/reviews/domain/entities/review_entity.dart';
-import 'package:t_store/features/reviews/domain/repositories/review_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/reviews/data/models/review_model.dart';
+import 'package:urban_thread/features/reviews/domain/entities/review_entity.dart';
+import 'package:urban_thread/features/reviews/domain/repositories/review_repository.dart';
 
 class ReviewRepositoryImpl implements ReviewRepository {
   final SupabaseService supabaseService;

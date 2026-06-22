@@ -1,5 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/utils/helpers/logger_helper.dart';
+import 'package:urban_thread/core/utils/helpers/logger_helper.dart';
  
 class AppBlocObserver extends BlocObserver {
   @override

@@ -1,9 +1,9 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/supabase/supabase_service.dart';
-import 'package:t_store/core/supabase/supabase_tables.dart';
-import 'package:t_store/features/wishlist/data/models/wishlist_item_model.dart';
-import 'package:t_store/features/wishlist/domain/entities/wishlist_item_entity.dart';
-import 'package:t_store/features/wishlist/domain/repositories/wishlist_repository.dart';
+import 'package:urban_thread/core/supabase/supabase_service.dart';
+import 'package:urban_thread/core/supabase/supabase_tables.dart';
+import 'package:urban_thread/features/wishlist/data/models/wishlist_item_model.dart';
+import 'package:urban_thread/features/wishlist/domain/entities/wishlist_item_entity.dart';
+import 'package:urban_thread/features/wishlist/domain/repositories/wishlist_repository.dart';
 
 class WishlistRepositoryImpl implements WishlistRepository {
   final SupabaseService supabaseService;

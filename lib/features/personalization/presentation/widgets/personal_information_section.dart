@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:t_store/core/common/view_models/section_heading_view_model.dart';
-import 'package:t_store/core/common/widgets/section_heading.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/features/personalization/presentation/view_models/profile_entity_tile_model.dart';
-import 'package:t_store/features/personalization/presentation/widgets/profile_entity_tile_list.dart';
+import 'package:urban_thread/core/common/view_models/section_heading_view_model.dart';
+import 'package:urban_thread/core/common/widgets/section_heading.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/features/personalization/presentation/view_models/profile_entity_tile_model.dart';
+import 'package:urban_thread/features/personalization/presentation/widgets/profile_entity_tile_list.dart';
 
 class PersonalInformationSection extends StatelessWidget {
   const PersonalInformationSection({

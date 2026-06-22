@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:t_store/core/depandancy_injection/service_locator.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/features/auth/domain/usecases/login_usecase.dart';
-import 'package:t_store/features/auth/presentation/logic/login/login_state.dart';
+import 'package:urban_thread/core/depandancy_injection/service_locator.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/features/auth/domain/usecases/login_usecase.dart';
+import 'package:urban_thread/features/auth/presentation/logic/login/login_state.dart';
 
 class LoginCubit extends Cubit<LoginState> {
   LoginCubit() : super(const LoginState());

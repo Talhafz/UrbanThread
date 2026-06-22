@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/features/auth/data/models/change_password_response.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/features/auth/data/models/change_password_response.dart';
 
 class SetNewPasswordState extends Equatable {
   final SetNewPasswordStatus status;

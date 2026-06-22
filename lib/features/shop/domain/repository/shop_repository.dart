@@ -1,6 +1,6 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/core/utils/exceptions/exceptions.dart';
-import 'package:t_store/features/shop/domain/entities/product_entity.dart';
+import 'package:urban_thread/core/utils/exceptions/exceptions.dart';
+import 'package:urban_thread/features/shop/domain/entities/product_entity.dart';
 
 abstract class ShopRepository {
   Future<Either<TExceptions, List<ProductEntity>>> getProductsList({

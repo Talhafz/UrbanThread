@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:t_store/core/enums/status.dart';
-import 'package:t_store/core/utils/constants/sizes.dart';
-import 'package:t_store/core/utils/constants/text_strings.dart';
-import 'package:t_store/core/utils/helpers/helper_functions.dart';
-import 'package:t_store/core/utils/validators/validation.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_cubit.dart';
-import 'package:t_store/features/auth/presentation/cubit/auth_state.dart';
-import 'package:t_store/features/auth/presentation/views/login/login_view.dart';
+import 'package:urban_thread/core/enums/status.dart';
+import 'package:urban_thread/core/utils/constants/sizes.dart';
+import 'package:urban_thread/core/utils/constants/text_strings.dart';
+import 'package:urban_thread/core/utils/helpers/helper_functions.dart';
+import 'package:urban_thread/core/utils/validators/validation.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:urban_thread/features/auth/presentation/cubit/auth_state.dart';
+import 'package:urban_thread/features/auth/presentation/views/login/login_view.dart';
 
 import 'terms_and_privacy_agreement.dart';
 

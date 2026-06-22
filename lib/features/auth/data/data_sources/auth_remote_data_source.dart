@@ -1,19 +1,19 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/services.dart';
-import 'package:t_store/core/depandancy_injection/service_locator.dart';
-import 'package:t_store/core/network/dio_client.dart';
-import 'package:t_store/core/utils/constants/api_constants.dart';
-import 'package:t_store/core/utils/helpers/dio_exception_helper.dart';
-import 'package:t_store/core/utils/helpers/platform_exception_helper.dart';
-import 'package:t_store/features/auth/data/models/change_password_req_body.dart';
-import 'package:t_store/features/auth/data/models/change_password_response.dart';
-import 'package:t_store/features/auth/data/models/login_req_body.dart';
-import 'package:t_store/features/auth/data/models/login_response.dart';
-import 'package:t_store/features/auth/data/models/register_req_body.dart';
-import 'package:t_store/features/auth/data/models/register_response.dart';
-import 'package:t_store/features/auth/data/models/send_otp_req_body.dart';
-import 'package:t_store/features/auth/data/models/send_otp_response.dart';
+import 'package:urban_thread/core/depandancy_injection/service_locator.dart';
+import 'package:urban_thread/core/network/dio_client.dart';
+import 'package:urban_thread/core/utils/constants/api_constants.dart';
+import 'package:urban_thread/core/utils/helpers/dio_exception_helper.dart';
+import 'package:urban_thread/core/utils/helpers/platform_exception_helper.dart';
+import 'package:urban_thread/features/auth/data/models/change_password_req_body.dart';
+import 'package:urban_thread/features/auth/data/models/change_password_response.dart';
+import 'package:urban_thread/features/auth/data/models/login_req_body.dart';
+import 'package:urban_thread/features/auth/data/models/login_response.dart';
+import 'package:urban_thread/features/auth/data/models/register_req_body.dart';
+import 'package:urban_thread/features/auth/data/models/register_response.dart';
+import 'package:urban_thread/features/auth/data/models/send_otp_req_body.dart';
+import 'package:urban_thread/features/auth/data/models/send_otp_response.dart';
 
 abstract class AuthRemoteDataSource {
   Future<Either<String, RegisterUserData>> register(

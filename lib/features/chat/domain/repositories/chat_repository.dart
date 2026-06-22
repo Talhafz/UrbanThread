@@ -1,5 +1,5 @@
 import 'package:dartz/dartz.dart';
-import 'package:t_store/features/chat/domain/entities/chat_message_entity.dart';
+import 'package:urban_thread/features/chat/domain/entities/chat_message_entity.dart';
 
 abstract class ChatRepository {
   Future<Either<String, List<ChatMessageEntity>>> getMessages({
