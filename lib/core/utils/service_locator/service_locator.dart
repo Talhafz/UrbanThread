@@ -38,8 +38,5 @@ void setupOldServiceLocator() {
       shopRepository: getIt.get<ShopRepositoryImpl>()));
 
 // register controllers
-  // NavigationMenuCubit
-  if (!getIt.isRegistered<NavigationMenuCubit>()) {
-    getIt.registerFactory<NavigationMenuCubit>(() => NavigationMenuCubit());
-  }
+  // NavigationMenuCubit is now registered in dependency_injection/service_locator.dart
 }
