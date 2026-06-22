@@ -35,3 +35,4 @@ pubspec.lock
 # Android Studio
 android/local.properties
 android/*.iml
+android/fastlane/Fastfile
